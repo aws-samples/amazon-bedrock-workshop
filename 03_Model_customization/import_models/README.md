@@ -188,7 +188,7 @@ Although there's generally no heavy client-side processing or GPU required to im
 2. How to run notebooks with fast and stable network access, and large storage volumes if a full model download is required
 
 > ℹ️ **Tips:**
-> - See [qwen-3/CMI-Qwen3-HF-StreamCopy.ipynb](qwen3/CMI-Qwen3-HF-StreamCopy.ipynb) for an example copying a model from Hugging Face Hub directly to Amazon S3 without needing to store the whole model on the notebook.
+> - See [qwen-3/CMI-Qwen3-HF-StreamCopy.ipynb](qwen-3/CMI-Qwen3-HF-StreamCopy.ipynb) for an example copying a model from Hugging Face Hub directly to Amazon S3 without needing to store the whole model on the notebook.
 > - Note the `aws s3` CLI and `upload_file{obj}` methods in boto3 automatically perform parallelized multipart uploads for large files, which substantially improves performance over the basic `PutObject` API.
 
 Managed cloud notebooks in [Amazon SageMaker AI](https://docs.aws.amazon.com/sagemaker/latest/dg/machine-learning-environments.html) provide environments where you can run these samples with scalable infrastructure and native integration with AWS IAM permissions.

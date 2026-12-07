@@ -361,11 +361,12 @@
         },
         "filelock": {
             "hashes": [
-                "sha256:adbc88eabb99d2fec8c9c1b229b171f18afa655400173ddc653d5d01501fb9f2",
-                "sha256:c401f4f8377c4464e6db25fff06205fd89bdd83b65eb0488ed1b160f780e21de"
+                "sha256:143407310acf479e82d88068e3b9a6486f45fb410c0ed8729fe7359eaabeb6f1",
+                "sha256:f933f39f7e01249a4a49b9abab30edc6d4b874624c3de5dd0b0d137aa8adb979"
             ],
-            "markers": "python_version >= '3.9'",
-            "version": "==3.18.0"
+            "index": "pypi",
+            "markers": "python_version >= '3.11'",
+            "version": "==4.3.0"
         },
         "filetype": {
             "hashes": [
